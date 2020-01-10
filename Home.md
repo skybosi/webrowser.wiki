@@ -17,3 +17,12 @@ Welcome to the webrowser wiki!
 │  └─render    // 通用模板集合
 └─utils
 ```
+
+## 效果截图
+![Home](./image/Home.jpg)
+
+### 引用及参考
+
+- [ColorUi](https://github.com/weilanwl/ColorUI)
+- [westore-diff](https://github.com/Tencent/westore#json-diff)
+
